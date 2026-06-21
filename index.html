@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CarbonWise — Track Your Impact, Reduce Your Footprint</title>
+  <meta name="description" content="CarbonWise helps you measure your carbon footprint, understand your emissions, and discover practical ways to live more sustainably." />
+
+  <!-- Fonts: Space Grotesk (display) / Inter (body) / JetBrains Mono (data) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============== SKIP LINK ============== -->
+  <a class="skip-link" href="#calculator">Skip to calculator</a>
+
+  <!-- ============== NAVBAR ============== -->
+  <header class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <a href="#home" class="nav-brand" aria-label="CarbonWise home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2"/>
+            <path d="M16 7C16 7 10 12 10 17.5C10 20.5 12.7 23 16 23C19.3 23 22 20.5 22 17.5C22 15.8 21 14.2 20 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">CarbonWise</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="#home" class="nav-link" data-nav>Home</a>
+        <a href="#about" class="nav-link" data-nav>About</a>
+        <a href="#calculator" class="nav-link" data-nav>Calculator</a>
+        <a href="#dashboard" class="nav-link" data-nav>Dashboard</a>
+        <a href="#challenges" class="nav-link" data-nav>Challenges</a>
+        <a href="#tips" class="nav-link" data-nav>Tips</a>
+        <a href="#contact" class="nav-link" data-nav>Contact</a>
+      </nav>
+
+      <a href="#calculator" class="btn btn-primary btn-sm nav-cta">Calculate Now</a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ============== SECTION 1 — HERO ============== -->
+    <section id="home" class="hero">
+      <div class="hero-bg-decor" aria-hidden="true">
+        <span class="blob blob-a"></span>
+        <span class="blob blob-b"></span>
+        <span class="grid-overlay"></span>
+      </div>
+
+      <div class="hero-container">
+        <div class="hero-content">
+          <span class="eyebrow">Carbon Footprint Awareness Platform</span>
+          <h1 class="hero-title">Your daily choices<br><span class="text-gradient">shape the planet.</span></h1>
+          <p class="hero-sub">CarbonWise helps you measure your carbon footprint, understand where your emissions come from, and discover practical ways to live more sustainably.</p>
+          <div class="hero-actions">
+            <a href="#calculator" class="btn btn-primary btn-lg">Calculate My Footprint</a>
+            <a href="#about" class="btn btn-secondary btn-lg">Learn More</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="meter-orbit">
+            <div class="orbit-ring ring-1"></div>
+            <div class="orbit-ring ring-2"></div>
+
+            <svg class="meter-core" viewBox="0 0 200 200">
+              <defs>
+                <linearGradient id="heroGaugeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#16A34A"/>
+                  <stop offset="100%" stop-color="#0EA5E9"/>
+                </linearGradient>
+              </defs>
+              <circle cx="100" cy="100" r="82" class="meter-track"/>
+              <circle cx="100" cy="100" r="82" class="meter-fill" stroke="url(#heroGaugeGradient)"/>
+            </svg>
+            <div class="meter-label">
+              <span class="meter-value">CO₂</span>
+              <span class="meter-caption">Your Footprint</span>
+            </div>
+
+            <div class="orbit-chip chip-1"><span class="chip-inner">🚗</span></div>
+            <div class="orbit-chip chip-2"><span class="chip-inner">⚡</span></div>
+            <div class="orbit-chip chip-3"><span class="chip-inner">🍽️</span></div>
+            <div class="orbit-chip chip-4"><span class="chip-inner">♻️</span></div>
+          </div>
+
+          <div class="float-badge badge-1 reveal">
+            <span class="badge-icon">🏠</span>
+            <span class="badge-text"><strong>Household Emissions</strong>Avg. 4.2t CO₂e / year</span>
+          </div>
+          <div class="float-badge badge-2 reveal">
+            <span class="badge-icon">🚌</span>
+            <span class="badge-text"><strong>Transport Impact</strong>Up to 29% of footprint</span>
+          </div>
+          <div class="float-badge badge-3 reveal">
+            <span class="badge-icon">💡</span>
+            <span class="badge-text"><strong>Energy Savings</strong>Save up to 600kg CO₂e</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== SECTION 2 — ABOUT CARBON FOOTPRINT ============== -->
+    <section id="about" class="about section reveal">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="eyebrow">Understanding Impact</span>
+          <h2>What is a carbon footprint, really?</h2>
+          <p class="section-sub">A carbon footprint is the total amount of greenhouse gases — mostly CO₂ — generated by your everyday actions, from the commute you take to the food on your plate. Every choice carries a hidden emissions cost, and small, repeated habits add up to a meaningful share of global emissions.</p>
+        </div>
+
+        <div class="about-why">
+          <div class="why-col">
+            <h3>Why it matters</h3>
+            <p>Rising greenhouse gas concentrations drive global warming, extreme weather, and ecosystem stress. Individual footprints, multiplied across billions of people, are a major lever for change — and understanding yours is the first step toward reducing it.</p>
+          </div>
+          <div class="why-col">
+            <h3>Why reducing it helps</h3>
+            <p>Lowering your footprint reduces demand for carbon-intensive energy and goods, conserves resources, and often saves money. Collective small changes compound into significant climate impact over time.</p>
+          </div>
+        </div>
+
+        <h3 class="contributors-heading">Major contributors to your footprint</h3>
+        <div class="contributors-grid">
+          <article class="contributor-card reveal">
+            <span class="card-icon icon-transport" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M5 17h14M5 17a2 2 0 1 0 4 0M5 17a2 2 0 1 1 4 0m6 0a2 2 0 1 0 4 0m-4 0a2 2 0 1 1 4 0M5 17l1.5-6.5A2 2 0 0 1 8.4 9h7.2a2 2 0 0 1 1.9 1.5L19 17M5 17H3m16 0h2M7 13h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h4>Transportation</h4>
+            <p>Cars, flights, and daily commutes are among the largest sources of personal emissions.</p>
+          </article>
+          <article class="contributor-card reveal">
+            <span class="card-icon icon-energy" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h4>Home Energy</h4>
+            <p>Electricity, heating, and cooling consumption quietly drive a huge share of household emissions.</p>
+          </article>
+          <article class="contributor-card reveal">
+            <span class="card-icon icon-food" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M11 2v8a3 3 0 0 1-3 3v9M8 2v6M5 2v6M19 2c-2 1-3 3-3 6 0 2 1 3 3 3v11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h4>Food Habits</h4>
+            <p>Meat-heavy diets and food waste generate significantly more emissions than plant-forward eating.</p>
+          </article>
+          <article class="contributor-card reveal">
+            <span class="card-icon icon-shopping" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M6 2 4 6v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6l-2-4M3.5 6h17M9 10a3 3 0 0 0 6 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h4>Shopping &amp; Consumption</h4>
+            <p>Fast fashion, gadgets, and packaging-heavy goods carry manufacturing and shipping emissions.</p>
+          </article>
+          <article class="contributor-card reveal">
+            <span class="card-icon icon-waste" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M9 7V4h6v3M6 7l1 13a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-13M10 11v6M14 11v6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h4>Waste Generation</h4>
+            <p>Unrecycled and unsegregated waste — especially food waste — releases methane in landfills.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== SECTION 3 — CALCULATOR ============== -->
+    <section id="calculator" class="calculator section reveal">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="eyebrow">Measure Your Impact</span>
+          <h2>Calculate your carbon footprint</h2>
+          <p class="section-sub">Answer a few questions about your lifestyle. Your results stay on this device — nothing is sent anywhere.</p>
+        </div>
+
+        <div class="calc-layout">
+          <form id="footprint-form" class="calc-form" novalidate>
+
+            <fieldset class="calc-group">
+              <legend><span class="legend-icon" aria-hidden="true">🚗</span> Transportation</legend>
+              <div class="field-grid">
+                <div class="field">
+                  <label for="t-distance">Daily travel distance (km)</label>
+                  <input type="number" id="t-distance" name="t-distance" min="0" step="1" value="10" required />
+                </div>
+                <div class="field">
+                  <label for="t-mode">Primary transport mode</label>
+                  <select id="t-mode" name="t-mode">
+                    <option value="car">Car</option>
+                    <option value="bus">Bus</option>
+                    <option value="bike">Bike</option>
+                    <option value="train">Train</option>
+                    <option value="walking">Walking</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="t-flights">Flights per year</label>
+                  <input type="number" id="t-flights" name="t-flights" min="0" step="1" value="0" required />
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="calc-group">
+              <legend><span class="legend-icon" aria-hidden="true">⚡</span> Home Energy</legend>
+              <div class="field-grid">
+                <div class="field">
+                  <label for="e-electricity">Monthly electricity usage (kWh)</label>
+                  <input type="number" id="e-electricity" name="e-electricity" min="0" step="1" value="200" required />
+                </div>
+                <div class="field">
+                  <label for="e-ac">AC usage (hours/day)</label>
+                  <input type="number" id="e-ac" name="e-ac" min="0" max="24" step="1" value="2" required />
+                </div>
+                <div class="field">
+                  <label for="e-cooking">Cooking fuel usage level</label>
+                  <select id="e-cooking" name="e-cooking">
+                    <option value="low">Low</option>
+                    <option value="medium" selected>Medium</option>
+                    <option value="high">High</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="e-renewable">Do you use renewable energy?</label>
+                  <select id="e-renewable" name="e-renewable">
+                    <option value="no">No</option>
+                    <option value="yes">Yes</option>
+                  </select>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="calc-group">
+              <legend><span class="legend-icon" aria-hidden="true">🍽️</span> Food Habits</legend>
+              <div class="field-grid">
+                <div class="field">
+                  <label for="f-diet">Diet type</label>
+                  <select id="f-diet" name="f-diet">
+                    <option value="vegan">Vegan</option>
+                    <option value="vegetarian">Vegetarian</option>
+                    <option value="mixed" selected>Mixed</option>
+                    <option value="highmeat">High meat consumption</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="f-delivery">Food delivery frequency</label>
+                  <select id="f-delivery" name="f-delivery">
+                    <option value="rarely">Rarely</option>
+                    <option value="sometimes" selected>Sometimes (weekly)</option>
+                    <option value="often">Often (few times/week)</option>
+                    <option value="daily">Daily</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="f-packaged">Packaged food consumption</label>
+                  <select id="f-packaged" name="f-packaged">
+                    <option value="rarely">Rarely</option>
+                    <option value="sometimes" selected>Sometimes</option>
+                    <option value="often">Often</option>
+                    <option value="daily">Daily</option>
+                  </select>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="calc-group">
+              <legend><span class="legend-icon" aria-hidden="true">🛍️</span> Shopping &amp; Lifestyle</legend>
+              <div class="field-grid">
+                <div class="field">
+                  <label for="s-online">Online shopping frequency</label>
+                  <select id="s-online" name="s-online">
+                    <option value="rarely">Rarely</option>
+                    <option value="monthly" selected>Monthly</option>
+                    <option value="weekly">Weekly</option>
+                    <option value="multiple">Multiple times a week</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="s-clothing">Clothing purchases per month</label>
+                  <input type="number" id="s-clothing" name="s-clothing" min="0" step="1" value="1" required />
+                </div>
+                <div class="field">
+                  <label for="s-gadget">Gadget purchase frequency</label>
+                  <select id="s-gadget" name="s-gadget">
+                    <option value="rarely" selected>Rarely (yearly or less)</option>
+                    <option value="sometimes">Every few months</option>
+                    <option value="often">Often (monthly)</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="s-plastic">Plastic usage level</label>
+                  <select id="s-plastic" name="s-plastic">
+                    <option value="low">Low</option>
+                    <option value="medium" selected>Medium</option>
+                    <option value="high">High</option>
+                  </select>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="calc-group">
+              <legend><span class="legend-icon" aria-hidden="true">♻️</span> Waste</legend>
+              <div class="field-grid">
+                <div class="field">
+                  <label for="w-segregation">Do you segregate waste?</label>
+                  <select id="w-segregation" name="w-segregation">
+                    <option value="yes" selected>Yes</option>
+                    <option value="no">No</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="w-recycling">Do you recycle?</label>
+                  <select id="w-recycling" name="w-recycling">
+                    <option value="yes" selected>Yes</option>
+                    <option value="no">No</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="w-foodwaste">Food waste level</label>
+                  <select id="w-foodwaste" name="w-foodwaste">
+                    <option value="low">Low</option>
+                    <option value="medium" selected>Medium</option>
+                    <option value="high">High</option>
+                  </select>
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="calc-actions">
+              <button type="submit" class="btn btn-primary btn-lg">Calculate My Footprint</button>
+              <button type="button" id="reset-calc" class="btn btn-ghost">Reset Calculator</button>
+            </div>
+          </form>
+
+          <div class="calc-results" id="calc-results">
+            <!-- Empty state shown before first calculation -->
+            <div class="calc-empty-state" id="calc-empty-state">
+              <span class="empty-icon" aria-hidden="true">📊</span>
+              <h3>Your results will appear here</h3>
+              <p>Fill out the form and hit <strong>Calculate My Footprint</strong> to see your personalized carbon footprint analysis.</p>
+            </div>
+
+            <!-- Populated results (hidden until calculation runs) -->
+            <div class="calc-results-content" id="calc-results-content" hidden>
+              <div class="results-top">
+                <div class="gauge-wrap">
+                  <svg class="gauge-svg" id="resultGauge" viewBox="0 0 200 200">
+                    <defs>
+                      <linearGradient id="resultGaugeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#16A34A"/>
+                        <stop offset="100%" stop-color="#0EA5E9"/>
+                      </linearGradient>
+                    </defs>
+                    <circle cx="100" cy="100" r="82" class="meter-track"/>
+                    <circle cx="100" cy="100" r="82" class="meter-fill" id="resultGaugeFill" stroke="url(#resultGaugeGradient)"/>
+                  </svg>
+                  <div class="gauge-center">
+                    <span class="gauge-score" id="resultScore">0</span>
+                    <span class="gauge-max">/ 150</span>
+                  </div>
+                </div>
+                <div class="results-summary">
+                  <span class="result-level-badge" id="resultLevelBadge">—</span>
+                  <h3 id="resultBiggestArea">Your biggest impact area: —</h3>
+                  <p id="resultLevelDesc">Complete the calculator to see where your emissions come from.</p>
+                  <button type="button" class="btn btn-secondary btn-sm" id="download-summary">⬇ Download My Eco Summary</button>
+                </div>
+              </div>
+
+              <div class="results-breakdown">
+                <h4>Category breakdown</h4>
+                <div class="breakdown-bars" id="breakdownBars"><!-- injected by JS --></div>
+              </div>
+
+              <div class="results-reasons">
+                <h4>Top 3 reasons your footprint is high</h4>
+                <ol id="topReasons"><!-- injected by JS --></ol>
+              </div>
+
+              <a href="#recommendations" class="btn btn-primary btn-sm results-cta">See My Recommendations →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== SECTION 4 — RECOMMENDATIONS ============== -->
+    <section id="recommendations" class="recommendations section reveal">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="eyebrow">Personalized Guidance</span>
+          <h2>Recommendations built around your results</h2>
+          <p class="section-sub">These suggestions update automatically based on your calculator results, prioritizing your highest-impact categories first.</p>
+        </div>
+
+        <div class="recommendations-grid" id="recommendations-grid">
+          <div class="rec-empty-state" id="rec-empty-state">
+            <span class="empty-icon" aria-hidden="true">🌱</span>
+            <p>Calculate your footprint above to unlock personalized recommendations.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== SECTION 5 — DAILY ECO CHALLENGES ============== -->
+    <section id="challenges" class="challenges section reveal">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="eyebrow">Build the Habit</span>
+          <h2>Daily eco challenges</h2>
+          <p class="section-sub">Small, repeatable actions. Check them off as you go — your progress is saved automatically.</p>
+        </div>
+
+        <div class="challenge-progress">
+          <div class="challenge-progress-track">
+            <div class="challenge-progress-fill" id="challenge-progress-fill"></div>
+          </div>
+          <span class="challenge-progress-text" id="challenge-progress-text">0 of 8 completed</span>
+        </div>
+
+        <div class="challenges-grid" id="challenges-grid"><!-- injected by JS --></div>
+      </div>
+    </section>
+
+    <!-- ============== SECTION 6 — IMPACT DASHBOARD ============== -->
+    <section id="dashboard" class="dashboard section reveal">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="eyebrow">Your Progress</span>
+          <h2>Impact dashboard</h2>
+          <p class="section-sub">A live snapshot of your footprint and progress, combining your calculator results with completed challenges.</p>
+        </div>
+
+        <div class="dashboard-wrap" id="dashboard-wrap">
+          <div class="dashboard-empty-state" id="dashboard-empty-state">
+            <span class="empty-icon" aria-hidden="true">📈</span>
+            <h3>No data yet</h3>
+            <p>Complete the <a href="#calculator">carbon footprint calculator</a> to unlock your personal dashboard.</p>
+          </div>
+
+          <div class="dashboard-grid" id="dashboard-grid" hidden>
+            <div class="dash-card dash-score">
+              <div class="gauge-wrap gauge-wrap-sm">
+                <svg class="gauge-svg" viewBox="0 0 200 200">
+                  <defs>
+                    <linearGradient id="dashGaugeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#16A34A"/>
+                      <stop offset="100%" stop-color="#0EA5E9"/>
+                    </linearGradient>
+                  </defs>
+                  <circle cx="100" cy="100" r="82" class="meter-track"/>
+                  <circle cx="100" cy="100" r="82" class="meter-fill" id="dashGaugeFill" stroke="url(#dashGaugeGradient)"/>
+                </svg>
+                <div class="gauge-center">
+                  <span class="gauge-score" id="dashScore">0</span>
+                  <span class="gauge-max">/ 150</span>
+                </div>
+              </div>
+              <span class="result-level-badge" id="dashLevelBadge">—</span>
+              <p class="dash-label">Current footprint score</p>
+            </div>
+
+            <div class="dash-card dash-breakdown">
+              <h4>Category breakdown</h4>
+              <div class="breakdown-bars" id="dashBreakdownBars"><!-- injected by JS --></div>
+            </div>
+
+            <div class="dash-card dash-stat">
+              <span class="dash-stat-icon" aria-hidden="true">🎯</span>
+              <span class="dash-stat-value" id="dashBiggestArea">—</span>
+              <span class="dash-label">Biggest impact category</span>
+            </div>
+
+            <div class="dash-card dash-stat">
+              <span class="dash-stat-icon" aria-hidden="true">✅</span>
+              <span class="dash-stat-value" id="dashChallengeCount">0 / 8</span>
+              <span class="dash-label">Eco challenges completed</span>
+            </div>
+
+            <div class="dash-card dash-stat dash-stat-wide">
+              <span class="dash-stat-icon" aria-hidden="true">🌍</span>
+              <span class="dash-stat-value" id="dashReduction">0 kg CO₂e</span>
+              <span class="dash-label">Estimated annual reduction if recommendations are followed</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== SECTION 7 — TIPS ============== -->
+    <section id="tips" class="tips section reveal">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="eyebrow">Practical Knowledge</span>
+          <h2>Tips to reduce your carbon footprint</h2>
+          <p class="section-sub">Browse by category for simple, realistic changes you can start today.</p>
+        </div>
+
+        <div class="tips-tabs" id="tips-tabs" role="tablist">
+          <button class="tip-tab active" data-category="home" role="tab" aria-selected="true">🏠 Home</button>
+          <button class="tip-tab" data-category="travel" role="tab" aria-selected="false">🚲 Travel</button>
+          <button class="tip-tab" data-category="food" role="tab" aria-selected="false">🍽️ Food</button>
+          <button class="tip-tab" data-category="shopping" role="tab" aria-selected="false">🛍️ Shopping</button>
+          <button class="tip-tab" data-category="waste" role="tab" aria-selected="false">♻️ Waste</button>
+        </div>
+
+        <div class="tips-panels" id="tips-panels">
+          <ul class="tip-panel active" data-panel="home">
+            <li>Switch to LED bulbs throughout your home.</li>
+            <li>Unplug devices and reduce standby energy waste.</li>
+            <li>Use natural ventilation instead of AC when possible.</li>
+          </ul>
+          <ul class="tip-panel" data-panel="travel">
+            <li>Walk or cycle for trips under 3km.</li>
+            <li>Use public transport instead of driving alone.</li>
+            <li>Combine errands to reduce unnecessary trips.</li>
+          </ul>
+          <ul class="tip-panel" data-panel="food">
+            <li>Reduce meat-heavy meals a few times a week.</li>
+            <li>Plan meals to avoid food waste.</li>
+            <li>Choose local, seasonal produce when you can.</li>
+          </ul>
+          <ul class="tip-panel" data-panel="shopping">
+            <li>Buy durable products instead of disposable ones.</li>
+            <li>Avoid over-packaged goods where alternatives exist.</li>
+            <li>Repair instead of replace when possible.</li>
+          </ul>
+          <ul class="tip-panel" data-panel="waste">
+            <li>Recycle paper, glass, and plastic properly.</li>
+            <li>Compost biodegradable waste at home.</li>
+            <li>Reduce single-use plastics in daily routines.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== SECTION 8 — AWARENESS / STATISTICS ============== -->
+    <section id="stats" class="stats section reveal">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="eyebrow">The Bigger Picture</span>
+          <h2>Why this all adds up</h2>
+          <p class="section-sub">Context for why personal habits matter at a global scale.</p>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card reveal">
+            <span class="stat-counter" data-target="16" data-suffix="%">0%</span>
+            <p>of global greenhouse gas emissions come from transportation.</p>
+          </div>
+          <div class="stat-card reveal">
+            <span class="stat-counter" data-target="27" data-suffix="%">0%</span>
+            <p>of household emissions come from electricity and heating use.</p>
+          </div>
+          <div class="stat-card reveal">
+            <span class="stat-counter" data-target="8" data-suffix="%">0%</span>
+            <p>of global emissions are linked to food that's wasted, not eaten.</p>
+          </div>
+          <div class="stat-card reveal">
+            <span class="stat-counter" data-target="10" data-suffix="%">0%</span>
+            <p>of global carbon emissions come from the fashion industry.</p>
+          </div>
+          <div class="stat-card reveal">
+            <span class="stat-counter" data-target="600" data-suffix="kg">0kg</span>
+            <p>of CO₂e can be saved per year through efficient energy habits.</p>
+          </div>
+        </div>
+        <p class="stats-note">Figures shown are awareness-oriented demo estimates for educational purposes.</p>
+
+        <div class="dyk-grid">
+          <div class="dyk-card reveal">
+            <span class="dyk-badge">Did You Know?</span>
+            <p>A single long-haul flight can emit more CO₂ than some people produce in a year.</p>
+          </div>
+          <div class="dyk-card reveal">
+            <span class="dyk-badge">Did You Know?</span>
+            <p>Air-drying clothes instead of using a dryer can cut related emissions dramatically.</p>
+          </div>
+          <div class="dyk-card reveal">
+            <span class="dyk-badge">Did You Know?</span>
+            <p>Composting food scraps prevents methane — a gas far more potent than CO₂.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== SECTION 9 — WHY CARBONWISE MATTERS ============== -->
+    <section id="why" class="why section reveal">
+      <div class="section-inner why-inner">
+        <span class="eyebrow">The Case for Awareness</span>
+        <h2>Why CarbonWise matters</h2>
+        <p class="why-lead">Climate change can feel abstract — a problem for governments and corporations, not individuals. But every flight, meal, and purchase carries a real, measurable cost. Awareness is what turns an abstract crisis into a set of choices you can actually act on.</p>
+        <blockquote class="why-quote">"You can't change what you don't measure. Tracking your habits is the first real step toward changing them."</blockquote>
+        <p>Small lifestyle changes — swapping a few car trips for a bike ride, cutting one meat-heavy meal a week, recycling consistently — don't feel significant alone. But multiplied across days, months, and millions of people doing the same, they add up to meaningful reductions in global emissions. CarbonWise exists to make that math visible, personal, and actionable: see your number, understand what drives it, and get a clear next step instead of vague guilt.</p>
+      </div>
+    </section>
+
+    <!-- ============== SECTION 10 — GREEN PLEDGE CTA ============== -->
+    <section id="pledge" class="pledge">
+      <div class="pledge-bg" aria-hidden="true"></div>
+      <div class="pledge-inner">
+        <h2>Join the Green Pledge</h2>
+        <p>Commit to tracking your impact, trying one new habit a week, and building a lower-carbon lifestyle — one choice at a time.</p>
+        <a href="#calculator" class="btn btn-light btn-lg">Start My Low-Carbon Journey</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============== FOOTER / CONTACT ============== -->
+  <footer id="contact" class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="nav-brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2"/>
+              <path d="M16 7C16 7 10 12 10 17.5C10 20.5 12.7 23 16 23C19.3 23 22 20.5 22 17.5C22 15.8 21 14.2 20 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand-text">CarbonWise</span>
+        </a>
+        <p>Helping people understand and reduce their personal carbon footprint — one informed choice at a time.</p>
+      </div>
+
+      <div class="footer-links">
+        <h5>Navigate</h5>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#calculator">Calculator</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#challenges">Challenges</a>
+        <a href="#tips">Tips</a>
+      </div>
+
+      <div class="footer-contact">
+        <h5>Contact</h5>
+        <a href="mailto:hello@carbonwise.example">hello@carbonwise.example</a>
+        <span>123 Greenway Avenue, Earth</span>
+      </div>
+
+      <div class="footer-social">
+        <h5>Follow</h5>
+        <div class="social-row">
+          <a href="#" aria-label="CarbonWise on Twitter">𝕏</a>
+          <a href="#" aria-label="CarbonWise on Instagram">◎</a>
+          <a href="#" aria-label="CarbonWise on LinkedIn">in</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CarbonWise. All rights reserved.</span>
+      <span>Built for awareness, not surveillance.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
